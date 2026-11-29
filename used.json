@@ -63,5 +63,40 @@
   "flow": "hustler",
   "target": "https://neurobober.com/hustler/",
   "t": 1795199447
+ },
+ "o1": {
+  "account": "yandex-direct",
+  "variant": "direct_ad",
+  "flow": "G6",
+  "target": "https://neurobober.com/registration/?utm_source=rt1&utm_medium=cpc&utm_campaign=o1_pokoritel&utm_content=o1&utm_term=dater_g6_brand",
+  "t": 1795960262
+ },
+ "o2": {
+  "account": "yandex-direct",
+  "variant": "direct_ad",
+  "flow": "G2",
+  "target": "https://neurobober.com/registration/?utm_source=rt1&utm_medium=cpc&utm_campaign=o2_dating&utm_content=o2&utm_term=dater_g2_live",
+  "t": 1795960262
+ },
+ "o3": {
+  "account": "yandex-direct",
+  "variant": "direct_ad",
+  "flow": "G1",
+  "target": "https://neurobober.com/registration/?utm_source=rt1&utm_medium=cpc&utm_campaign=o3_apps&utm_content=o3&utm_term=dater_g1_apps",
+  "t": 1795960262
+ },
+ "o4": {
+  "account": "yandex-direct",
+  "variant": "direct_ad",
+  "flow": "G5",
+  "target": "https://neurobober.com/registration/?utm_source=rt1&utm_medium=cpc&utm_campaign=o4_confidence&utm_content=o4&utm_term=dater_g5_conf",
+  "t": 1795960262
+ },
+ "o5": {
+  "account": "yandex-direct",
+  "variant": "direct_ad",
+  "flow": "К-Леди",
+  "target": "https://neurobober.com/registration/?utm_source=rt1&utm_medium=cpc&utm_campaign=o5_lady&utm_content=o5&utm_term=lady_l1_union",
+  "t": 1795960262
  }
 }
