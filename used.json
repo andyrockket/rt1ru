@@ -98,5 +98,19 @@
   "flow": "К-Леди",
   "target": "https://neurobober.com/lady/",
   "t": 1795960262
+ },
+ "o6-va": {
+  "account": "yandex-direct",
+  "variant": "direct_landing_A",
+  "flow": "К1 — она прочитала и не ответила",
+  "target": "https://rt1.ru/o6-va/",
+  "t": 1796258906
+ },
+ "o6-vb": {
+  "account": "yandex-direct",
+  "variant": "direct_landing_B",
+  "flow": "К1 — она прочитала и не ответила",
+  "target": "https://rt1.ru/o6-vb/",
+  "t": 1796258906
  }
 }
