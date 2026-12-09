@@ -112,5 +112,12 @@
   "flow": "hustler",
   "target": "https://neurobober.com/hustler/",
   "t": 1796789696
+ },
+ "c4": {
+  "account": "seller_04",
+  "variant": "C",
+  "flow": "hustler",
+  "target": "https://neurobober.com/hustler/",
+  "t": 1796800053
  }
 }
