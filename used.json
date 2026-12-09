@@ -91,5 +91,12 @@
   "flow": "dater",
   "target": "https://neurobober.com/dater/",
   "t": 1796786529
+ },
+ "b4": {
+  "account": "seller_05",
+  "variant": "B",
+  "flow": "dater",
+  "target": "https://neurobober.com/dater/",
+  "t": 1796788884
  }
 }
