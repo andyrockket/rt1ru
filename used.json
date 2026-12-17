@@ -259,5 +259,12 @@
   "flow": "dater",
   "target": "https://neurobober.com/dater/",
   "t": 1797485690
+ },
+ "a29": {
+  "account": "seller_04",
+  "variant": "A",
+  "flow": "hustler",
+  "target": "https://neurobober.com/hustler/",
+  "t": 1797485697
  }
 }
