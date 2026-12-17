@@ -245,5 +245,12 @@
   "flow": "seller",
   "target": "https://neurobober.com/seller/",
   "t": 1797485676
+ },
+ "a27": {
+  "account": "seller_03",
+  "variant": "A",
+  "flow": "biohacker",
+  "target": "https://neurobober.com/biohacker/",
+  "t": 1797485683
  }
 }
