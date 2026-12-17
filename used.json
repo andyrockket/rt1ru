@@ -196,5 +196,12 @@
   "flow": "hustler",
   "target": "https://neurobober.com/hustler/",
   "t": 1797485628
+ },
+ "a20": {
+  "account": "seller_02",
+  "variant": "A",
+  "flow": "vibecoder",
+  "target": "https://neurobober.com/vibecoder/",
+  "t": 1797485634
  }
 }
