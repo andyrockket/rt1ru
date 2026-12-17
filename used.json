@@ -238,5 +238,12 @@
   "flow": "vibecoder",
   "target": "https://neurobober.com/vibecoder/",
   "t": 1797485669
+ },
+ "a26": {
+  "account": "seller_03",
+  "variant": "A",
+  "flow": "seller",
+  "target": "https://neurobober.com/seller/",
+  "t": 1797485676
  }
 }
